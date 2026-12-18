@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { navLinks } from "../data";
+import { navLinks } from "../Data";
 import Button from "./Button";
 
 const LOGO_SRC =
