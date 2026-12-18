@@ -3,7 +3,7 @@ import Button from "../components/Button";
 import CodeWindow from "../components/CodeWindow";
 import TrackCard from "../components/TrackCard";
 import WebinarBanner from "../components/WebinarBanner";
-import { campuses, courses, learningSteps } from "../data";
+import { campuses, courses, learningSteps } from "../Data";
 
 export default function Home() {
   return (
