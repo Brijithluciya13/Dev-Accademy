@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { navLinks, socialLinks } from "../data";
+import { navLinks, socialLinks } from "../Data";
 
 export default function Footer() {
   return (
