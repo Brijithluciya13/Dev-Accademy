@@ -1,6 +1,6 @@
 export const navLinks = [
   { label: "Home", to: "/" },
-  { label: "Courses", to: "/courses" },
+  { label: "Courses", to: "/course" },
   { label: "Webinars", to: "/webinars" },
   { label: "About", to: "/about" },
   { label: "Contact", to: "/contact" },
